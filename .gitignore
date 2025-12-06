@@ -1,0 +1,41 @@
+# Java/Spring Boot specific
+.gradle
+/build/
+/out/
+.mvn/wrapper/maven-wrapper.jar
+target/
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+hs_err_pid*
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.iws
+*.ipr
+/src/main/resources/application*.properties.bak
+/src/main/resources/application*.yml.bak
+*.log
+!src/main/resources/application.properties
+!src/main/resources/application.yml
+
+# React/Node.js specific
+/node_modules/
+/build/
+.env
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# IDE specific (common)
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db

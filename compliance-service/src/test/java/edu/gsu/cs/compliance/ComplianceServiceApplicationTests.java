@@ -1,0 +1,13 @@
+package edu.gsu.cs.compliance;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ComplianceServiceApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
